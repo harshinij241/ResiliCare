@@ -1,0 +1,52 @@
+[
+  {
+    "id": "rec_1770815902287_f9d1s3050",
+    "timestamp": "2026-02-11T13:18:22.287Z",
+    "humidity": 63,
+    "temperature": 41.25,
+    "heartRate": 0,
+    "device": "ESP32_Medical",
+    "critical": true,
+    "ip": "::ffff:10.87.255.103"
+  },
+  {
+    "id": "rec_1770815913269_gpyt5kw3r",
+    "timestamp": "2026-02-11T13:18:33.269Z",
+    "humidity": 63,
+    "temperature": 37.29,
+    "heartRate": 0,
+    "device": "ESP32_Medical",
+    "critical": false,
+    "ip": "::ffff:10.87.255.103"
+  },
+  {
+    "id": "rec_1770815922858_xvwrqtghh",
+    "timestamp": "2026-02-11T13:18:42.858Z",
+    "humidity": 63,
+    "temperature": 37.52,
+    "heartRate": 0,
+    "device": "ESP32_Medical",
+    "critical": false,
+    "ip": "::ffff:10.87.255.103"
+  },
+  {
+    "id": "rec_1770815933212_ti6qo6ci9",
+    "timestamp": "2026-02-11T13:18:53.212Z",
+    "humidity": 63,
+    "temperature": 37.44,
+    "heartRate": 0,
+    "device": "ESP32_Medical",
+    "critical": false,
+    "ip": "::ffff:10.87.255.103"
+  },
+  {
+    "id": "rec_1770815943160_whkinhij5",
+    "timestamp": "2026-02-11T13:19:03.160Z",
+    "humidity": 68,
+    "temperature": 36.95,
+    "heartRate": 120,
+    "device": "ESP32_Medical",
+    "critical": false,
+    "ip": "::ffff:10.87.255.103"
+  }
+]
